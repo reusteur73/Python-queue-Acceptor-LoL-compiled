@@ -6,7 +6,7 @@
 - Easy and quick setup, just run the script and follow the instructions.
 
 # How to use
- - `git clone https://github.com/reusteur73/Python-queue-Acceptor-LoL-compiled/`  
- - `cd Python-queue-Acceptor-LoL-compiled`
+ - `git clone https://github.com/reusteur73/Simple-Python-Lol-Queue-acceptor/`  
+ - `cd Simple-Python-Lol-Queue-acceptor`
  - `python -m pip install -r requirements.txt` 
  - `python lol_queue.py`  
